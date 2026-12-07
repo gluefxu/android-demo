@@ -3,6 +3,15 @@
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
+    <string name="login_label">Sign in</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue to the demo app.</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_sign_in">Sign in</string>
+    <string name="login_demo_hint">Demo only: any email and a password with 6 or more characters will work.</string>
+    <string name="login_error_email">Enter a valid email address</string>
+    <string name="login_error_password">Password must be at least 6 characters</string>
     <string name="second_fragment_label">Second Fragment</string>
     <string name="next">Next</string>
     <string name="previous">Previous</string>
